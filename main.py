@@ -1,5 +1,3 @@
-"""Main Tkinter GUI application for Borneo Cultures Museum (Group 01 - POLYCODE)."""
-
 import tkinter as tk
 from tkinter import ttk, messagebox
 
